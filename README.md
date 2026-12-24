@@ -3,11 +3,11 @@
  
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=garvsheth&label=Profile%20views&color=0e75b6&style=flat" alt="garvsheth" /> </p>
 
-- 🌱 I’m currently learning **AI Agents -> Langgraph, Prompt Engineering, Tool Calling, Chains**
 
-- 💬 Passionate about **Scalability of real world systems, Operating Systems, Networks and Electronics**
-
-- 📫 How to reach me **b23es1016@iitj.ac.in**
+- 🤖 Building AI-powered applications and exploring **Agentic AI, LangGraph, LLMs, and Tool Calling**
+- 💡 Interested in **Backend Engineering, System Design, Scalability, Operating Systems, and Computer Networks**
+- 🚀 Enjoy building practical software and solving real-world engineering problems
+- 📫 Reach me **b23es1016@iitj.ac.in**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
